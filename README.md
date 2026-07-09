@@ -8,9 +8,10 @@ Why the data we need often does not exist — and how generative AI can help us 
 ## Contents
 
 - [`Master_class_Ghana_all.pptx`](Master_class_Ghana_all.pptx) — full slide deck (59 slides)
-- [`synthetic_data_practical.ipynb`](synthetic_data_practical.ipynb) — hands-on practical session notebook
+- [`synthetic_data_practical.ipynb`](synthetic_data_practical.ipynb) — practical 1: synthetic **text** (sentiment) data in a Ghanaian language
+- [`accra_household_survey_synthetic.ipynb`](accra_household_survey_synthetic.ipynb) — practical 2: synthetic **tabular** household-survey data for Accra
 
-## Practical session
+## Practical 1 · Synthetic text data
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/ghana-masterclass-synthetic-data/blob/main/synthetic_data_practical.ipynb)
 
