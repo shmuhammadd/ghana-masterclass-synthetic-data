@@ -30,4 +30,4 @@ Bring a laptop — everything runs in the browser via Google Colab. Working in p
 
 ## Contact
 
-Shamsuddeen Hassan Muhammad — s.muhammad@imperial.ac.uk · https://shmuhammadd.github.io
+Shamsuddeen Hassan Muhammad — <s.muhammad@imperial.ac.uk> · <https://shmuhammadd.github.io>
