@@ -28,6 +28,19 @@ Bring a laptop — everything runs in the browser via Google Colab. Working in p
 
 > Synthetic data is a bridge, not a replacement. The final exam is always real data.
 
+## Practical 2 · Synthetic tabular survey data
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/shmuhammadd/ghana-masterclass-synthetic-data/blob/main/accra_household_survey_synthetic.ipynb)
+
+Build synthetic household-survey records for Greater Accra that mirror the statistics of a real survey without describing any real family:
+
+1. **Define** — the schema: fields, types, allowed values (the codebook)
+2. **Seed** — a small survey sample whose statistics anchor generation
+3. **Generate** — two routes: LLM prompting *and* a statistical generator
+4. **Filter** — schema validation, range checks, dedup
+5. **Review** — statistician's sanity checks on cross-field relationships
+6. **Evaluate** — fidelity (distribution plots), utility (train real vs synthetic), privacy (leakage check)
+
 ## Contact
 
 Shamsuddeen Hassan Muhammad — <s.muhammad@imperial.ac.uk> · <https://shmuhammadd.github.io>
